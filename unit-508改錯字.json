@@ -1,0 +1,1623 @@
+[
+  {
+    "id": 1,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["一目撩然", "眼花撩亂", "鳳毛麟角", "櫛比鱗次"],
+    "answer": 0,
+    "explanation": "應為「一目瞭然」。"
+  },
+  {
+    "id": 2,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["生病去世", "面黃飢瘦", "至理名言", "匆匆一瞥"],
+    "answer": 1,
+    "explanation": "應為「面黃肌瘦」。"
+  },
+  {
+    "id": 3,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["即使如此", "攫取獵物", "大塊朵頤", "走投無路"],
+    "answer": 2,
+    "explanation": "應為「大快朵頤」。"
+  },
+  {
+    "id": 4,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["滿腹牢騷", "病入膏肓", "察言觀色", "尋人啟示"],
+    "answer": 3,
+    "explanation": "應為「尋人啟事」。"
+  },
+  {
+    "id": 5,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["神采亦亦", "水到渠成", "絕不寬貸", "貿然行事"],
+    "answer": 0,
+    "explanation": "應為「神采奕奕」。"
+  },
+  {
+    "id": 6,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["一目瞭然", "眼花瞭亂", "鳳毛麟角", "櫛比鱗次"],
+    "answer": 1,
+    "explanation": "應為「眼花撩亂」。"
+  },
+  {
+    "id": 7,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["生病去世", "面黃肌瘦", "致理名言", "匆匆一瞥"],
+    "answer": 2,
+    "explanation": "應為「至理名言」。"
+  },
+  {
+    "id": 8,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["即使如此", "攫取獵物", "大快朵頤", "走頭無路"],
+    "answer": 3,
+    "explanation": "應為「走投無路」。"
+  },
+  {
+    "id": 9,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["滿腹勞騷", "病入膏肓", "察言觀色", "尋人啟事"],
+    "answer": 0,
+    "explanation": "應為「滿腹牢騷」。"
+  },
+  {
+    "id": 10,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["神采奕奕", "水道渠成", "絕不寬貸", "貿然行事"],
+    "answer": 1,
+    "explanation": "應為「水到渠成」。"
+  },
+  {
+    "id": 11,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["一目瞭然", "眼花撩亂", "生病去逝", "鳳毛麟角"],
+    "answer": 2,
+    "explanation": "應為「生病去世」。"
+  },
+  {
+    "id": 12,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["櫛比鱗次", "面黃肌瘦", "至理名言", "匆匆一暼"],
+    "answer": 3,
+    "explanation": "應為「匆匆一瞥」。"
+  },
+  {
+    "id": 13,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["既使如此", "攫取獵物", "大快朵頤", "走投無路"],
+    "answer": 0,
+    "explanation": "應為「即使如此」。"
+  },
+  {
+    "id": 14,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["滿腹牢騷", "病入膏荒", "察言觀色", "尋人啟事"],
+    "answer": 1,
+    "explanation": "應為「病入膏肓」。"
+  },
+  {
+    "id": 15,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["神采奕奕", "水到渠成", "絕不寬待", "貿然行事"],
+    "answer": 2,
+    "explanation": "應為「絕不寬貸」。"
+  },
+  {
+    "id": 16,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["一目瞭然", "眼花撩亂", "生病去世", "鳳毛鱗角"],
+    "answer": 3,
+    "explanation": "應為「鳳毛麟角」。"
+  },
+  {
+    "id": 17,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["櫛比林次", "面黃肌瘦", "至理名言", "匆匆一瞥"],
+    "answer": 0,
+    "explanation": "應為「櫛比鱗次」。"
+  },
+  {
+    "id": 18,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["即使如此", "厥取獵物", "大快朵頤", "走投無路"],
+    "answer": 1,
+    "explanation": "應為「攫取獵物」。"
+  },
+  {
+    "id": 19,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["滿腹牢騷", "病入膏肓", "察顏觀色", "尋人啟事"],
+    "answer": 2,
+    "explanation": "應為「察言觀色」。"
+  },
+  {
+    "id": 20,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個詞語有錯字？",
+    "options": ["神采奕奕", "水到渠成", "絕不寬貸", "茂然行事"],
+    "answer": 3,
+    "explanation": "應為「貿然行事」。"
+  },
+  {
+    "id": 21,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["匆匆一瞥", "大塊朵頤", "面黃飢瘦", "鳳毛鱗角"],
+    "answer": 0,
+    "explanation": "應為「大快朵頤」、「面黃肌瘦」、「鳳毛麟角」。"
+  },
+  {
+    "id": 22,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一目撩然", "眼花撩亂", "生病去逝", "櫛比林次"],
+    "answer": 1,
+    "explanation": "應為「一目瞭然」、「眼花撩亂」、「生病去世」、「櫛比鱗次」。"
+  },
+  {
+    "id": 23,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["致理名言", "既使如此", "攫取獵物", "走頭無路"],
+    "answer": 2,
+    "explanation": "應為「至理名言」、「即使如此」、「走投無路」。"
+  },
+  {
+    "id": 24,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["滿腹勞騷", "病入膏荒", "察顏觀色", "尋人啟事"],
+    "answer": 3,
+    "explanation": "應為「滿腹牢騷」、「病入膏肓」、「察言觀色」。"
+  },
+  {
+    "id": 25,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["神采奕奕", "水道渠成", "絕不寬待", "茂然行事"],
+    "answer": 0,
+    "explanation": "應為「水到渠成」、「絕不寬貸」、「貿然行事」。"
+  },
+  {
+    "id": 26,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一目撩然", "一目瞭然", "眼花瞭亂", "生病去逝"],
+    "answer": 1,
+    "explanation": "應為「眼花撩亂」、「生病去世」。"
+  },
+  {
+    "id": 27,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["鳳毛鱗角", "櫛比林次", "面黃肌瘦", "致理名言"],
+    "answer": 2,
+    "explanation": "應為「鳳毛麟角」、「櫛比鱗次」、「至理名言」。"
+  },
+  {
+    "id": 28,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["匆匆一暼", "既使如此", "厥取獵物", "大快朵頤"],
+    "answer": 3,
+    "explanation": "應為「匆匆一瞥」、「即使如此」、「攫取獵物」。"
+  },
+  {
+    "id": 29,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["走投無路", "滿腹勞騷", "病入膏荒", "察顏觀色"],
+    "answer": 0,
+    "explanation": "應為「滿腹牢騷」、「病入膏肓」、「察言觀色」。"
+  },
+  {
+    "id": 30,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["尋人啟示", "神采奕奕", "水道渠成", "絕不寬待"],
+    "answer": 1,
+    "explanation": "應為「尋人啟事」、「水到渠成」、「絕不寬貸」。"
+  },
+  {
+    "id": 31,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["茂然行事", "一目撩然", "眼花撩亂", "生病去逝"],
+    "answer": 2,
+    "explanation": "應為「貿然行事」、「一目瞭然」、「生病去世」。"
+  },
+  {
+    "id": 32,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["鳳毛鱗角", "櫛比林次", "面黃飢瘦", "至理名言"],
+    "answer": 3,
+    "explanation": "應為「鳳毛麟角」、「櫛比鱗次」、「面黃肌瘦」。"
+  },
+  {
+    "id": 33,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["匆匆一瞥", "既使如此", "厥取獵物", "大塊朵頤"],
+    "answer": 0,
+    "explanation": "應為「即使如此」、「攫取獵物」、「大快朵頤」。"
+  },
+  {
+    "id": 34,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["走頭無路", "滿腹牢騷", "病入膏荒", "察顏觀色"],
+    "answer": 1,
+    "explanation": "應為「走投無路」、「病入膏肓」、「察言觀色」。"
+  },
+  {
+    "id": 35,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["尋人啟示", "神采亦亦", "水到渠成", "絕不寬待"],
+    "answer": 2,
+    "explanation": "應為「尋人啟事」、「神采奕奕」、「絕不寬貸」。"
+  },
+  {
+    "id": 36,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["茂然行事", "一目撩然", "眼花瞭亂", "生病去世"],
+    "answer": 3,
+    "explanation": "應為「貿然行事」、「一目瞭然」、「眼花撩亂」。"
+  },
+  {
+    "id": 37,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["鳳毛麟角", "櫛比林次", "面黃飢瘦", "致理名言"],
+    "answer": 0,
+    "explanation": "應為「櫛比鱗次」、「面黃肌瘦」、「至理名言」。"
+  },
+  {
+    "id": 38,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["匆匆一暼", "即使如此", "厥取獵物", "大塊朵頤"],
+    "answer": 1,
+    "explanation": "應為「匆匆一瞥」、「攫取獵物」、「大快朵頤」。"
+  },
+  {
+    "id": 39,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["走頭無路", "滿腹勞騷", "病入膏肓", "察顏觀色"],
+    "answer": 2,
+    "explanation": "應為「走投無路」、「滿腹牢騷」、「察言觀色」。"
+  },
+  {
+    "id": 40,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["尋人啟示", "神采亦亦", "水道渠成", "絕不寬貸"],
+    "answer": 3,
+    "explanation": "應為「尋人啟事」、「神采奕奕」、「水到渠成」。"
+  },
+  {
+    "id": 1,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["恬不知恥", "試目以待", "固步自封", "實事求事"],
+    "answer": 0,
+    "explanation": "正確寫法為「恬不知恥」、「拭目以待」、「故步自封」、「實事求是」。"
+  },
+  {
+    "id": 2,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一柱香之間", "不省人事", "名列前矛", "毛盾之間"],
+    "answer": 1,
+    "explanation": "正確寫法為「一炷香」、「不省人事」、「名列前茅」、「矛盾之間」。"
+  },
+  {
+    "id": 3,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["三顧矛廬", "矛遂自薦", "內閣成員", "伏首認罪"],
+    "answer": 2,
+    "explanation": "正確寫法為「三顧茅廬」、「毛遂自薦」、「內閣成員」、「俯首認罪」。"
+  },
+  {
+    "id": 4,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["元霄燈會", "九宵雲外", "不明究理", "出其不意"],
+    "answer": 3,
+    "explanation": "正確寫法為「元宵燈會」、「九霄雲外」、「不明就裡」、「出其不意」。"
+  },
+  {
+    "id": 5,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["出奇制勝", "克苦耐勞", "故有文化", "禮上往來"],
+    "answer": 0,
+    "explanation": "正確寫法為「出奇制勝」、「刻苦耐勞」、「固有文化」、「禮尚往來」。"
+  },
+  {
+    "id": 6,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["忝不知恥", "拭目以待", "故步自封", "實事求事"],
+    "answer": 1,
+    "explanation": "正確寫法為「恬不知恥」、「拭目以待」、「故步自封」、「實事求是」。"
+  },
+  {
+    "id": 7,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一柱香之間", "不醒人事", "名列前茅", "毛盾之間"],
+    "answer": 2,
+    "explanation": "正確寫法為「一炷香」、「不省人事」、「名列前茅」、「矛盾之間」。"
+  },
+  {
+    "id": 8,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["三顧矛廬", "矛遂自薦", "內閤成員", "俯首認罪"],
+    "answer": 3,
+    "explanation": "正確寫法為「三顧茅廬」、「毛遂自薦」、「內閣成員」、「俯首認罪」。"
+  },
+  {
+    "id": 9,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["元宵燈會", "九宵雲外", "不明究理", "出奇不意"],
+    "answer": 0,
+    "explanation": "正確寫法為「元宵燈會」、「九霄雲外」、「不明就裡」、「出其不意」。"
+  },
+  {
+    "id": 10,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["出奇致勝", "刻苦耐勞", "故有文化", "禮上往來"],
+    "answer": 1,
+    "explanation": "正確寫法為「出奇制勝」、「刻苦耐勞」、「固有文化」、「禮尚往來」。"
+  },
+  {
+    "id": 11,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["恬不知恥", "試目以待", "故步自封", "實事求事"],
+    "answer": 2,
+    "explanation": "正確寫法為「恬不知恥」、「拭目以待」、「故步自封」、「實事求是」。"
+  },
+  {
+    "id": 12,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一柱香之間", "不醒人事", "名列前矛", "矛盾之間"],
+    "answer": 3,
+    "explanation": "正確寫法為「一炷香」、「不省人事」、「名列前茅」、「矛盾之間」。"
+  },
+  {
+    "id": 13,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["忝不知恥", "拭目以待", "故步自封", "實事求是"],
+    "answer": 0,
+    "explanation": "應為「恬不知恥」。"
+  },
+  {
+    "id": 14,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一炷香", "不醒人事", "名列前茅", "矛盾之間"],
+    "answer": 1,
+    "explanation": "應為「不省人事」。"
+  },
+  {
+    "id": 15,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["三顧茅廬", "毛遂自薦", "內閤成員", "俯首認罪"],
+    "answer": 2,
+    "explanation": "應為「內閣成員」。"
+  },
+  {
+    "id": 16,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["元宵燈會", "九霄雲外", "不明就裡", "出奇不意"],
+    "answer": 3,
+    "explanation": "應為「出其不意」。"
+  },
+  {
+    "id": 17,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["出奇致勝", "刻苦耐勞", "固有文化", "禮尚往來"],
+    "answer": 0,
+    "explanation": "應為「出奇制勝」。"
+  },
+  {
+    "id": 18,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["恬不知恥", "試目以待", "故步自封", "實事求是"],
+    "answer": 1,
+    "explanation": "應為「拭目以待」。"
+  },
+  {
+    "id": 19,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一炷香", "不省人事", "名列前矛", "矛盾之間"],
+    "answer": 2,
+    "explanation": "應為「名列前茅」。"
+  },
+  {
+    "id": 20,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["三顧茅廬", "毛遂自薦", "內閣成員", "伏首認罪"],
+    "answer": 3,
+    "explanation": "應為「俯首認罪」。"
+  },
+  {
+    "id": 21,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["元霄燈會", "九霄雲外", "不明就裡", "出其不意"],
+    "answer": 0,
+    "explanation": "應為「元宵燈會」。"
+  },
+  {
+    "id": 22,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["出奇制勝", "克苦耐勞", "固有文化", "禮尚往來"],
+    "answer": 1,
+    "explanation": "應為「刻苦耐勞」。"
+  },
+  {
+    "id": 23,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["恬不知恥", "拭目以待", "固步自封", "實事求是"],
+    "answer": 2,
+    "explanation": "應為「故步自封」。"
+  },
+  {
+    "id": 24,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一炷香", "不省人事", "名列前茅", "毛盾之間"],
+    "answer": 3,
+    "explanation": "應為「矛盾之間」。"
+  },
+  {
+    "id": 25,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["三顧矛廬", "毛遂自薦", "內閣成員", "俯首認罪"],
+    "answer": 0,
+    "explanation": "應為「三顧茅廬」。"
+  },
+  {
+    "id": 26,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["元宵燈會", "九宵雲外", "不明就裡", "出其不意"],
+    "answer": 1,
+    "explanation": "應為「九霄雲外」。"
+  },
+  {
+    "id": 27,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["出奇制勝", "刻苦耐勞", "故有文化", "禮尚往來"],
+    "answer": 2,
+    "explanation": "應為「固有文化」。"
+  },
+  {
+    "id": 28,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["恬不知恥", "拭目以待", "故步自封", "實事求事"],
+    "answer": 3,
+    "explanation": "應為「實事求是」。"
+  },
+  {
+    "id": 29,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一柱香之間", "不省人事", "名列前茅", "矛盾之間"],
+    "answer": 0,
+    "explanation": "應為「一炷香」。"
+  },
+  {
+    "id": 30,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["三顧茅廬", "矛遂自薦", "內閣成員", "俯首認罪"],
+    "answer": 1,
+    "explanation": "應為「毛遂自薦」。"
+  },
+  {
+    "id": 31,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["元宵燈會", "九霄雲外", "不明究理", "出其不意"],
+    "answer": 2,
+    "explanation": "應為「不明就裡」。"
+  },
+  {
+    "id": 32,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["出奇制勝", "刻苦耐勞", "固有文化", "禮上往來"],
+    "answer": 3,
+    "explanation": "應為「禮尚往來」。"
+  },
+  {
+    "id": 33,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["三顧茅廬", "毛遂自薦", "內閤成員", "伏首認罪"],
+    "answer": 0,
+    "explanation": "正確寫法為「三顧茅廬」、「毛遂自薦」、「內閣成員」、「俯首認罪」。"
+  },
+  {
+    "id": 34,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["元霄燈會", "九霄雲外", "不明究理", "出其不意"],
+    "answer": 1,
+    "explanation": "正確寫法為「元宵燈會」、「九霄雲外」、「不明就裡」、「出其不意」。"
+  },
+  {
+    "id": 35,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["出奇致勝", "克苦耐勞", "固有文化", "禮上往來"],
+    "answer": 2,
+    "explanation": "正確寫法為「出奇制勝」、「刻苦耐勞」、「固有文化」、「禮尚往來」。"
+  },
+  {
+    "id": 36,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["忝不知恥", "試目以待", "故步自封", "實事求是"],
+    "answer": 3,
+    "explanation": "正確寫法為「恬不知恥」、「拭目以待」、「故步自封」、「實事求是」。"
+  },
+  {
+    "id": 37,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一炷香", "不醒人事", "名列前矛", "毛盾之間"],
+    "answer": 0,
+    "explanation": "正確寫法為「一炷香」、「不省人事」、「名列前茅」、「矛盾之間」。"
+  },
+  {
+    "id": 38,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["三顧矛廬", "毛遂自薦", "內閤成員", "伏首認罪"],
+    "answer": 1,
+    "explanation": "正確寫法為「三顧茅廬」、「毛遂自薦」、「內閣成員」、「俯首認罪」。"
+  },
+  {
+    "id": 39,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["元霄燈會", "九宵雲外", "不明就裡", "出奇不意"],
+    "answer": 2,
+    "explanation": "正確寫法為「元宵燈會」、「九霄雲外」、「不明就裡」、「出其不意」。"
+  },
+  {
+    "id": 40,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["出奇致勝", "克苦耐勞", "故有文化", "禮尚往來"],
+    "answer": 3,
+    "explanation": "正確寫法為「出奇制勝」、「刻苦耐勞」、「固有文化」、「禮尚往來」。"
+  },
+  {
+    "id": 1,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["曲指可數", "抱怨不已", "披荊斬棘", "嶄露頭角"],
+    "answer": 0,
+    "explanation": "正確寫法為「屈指可數」。"
+  },
+  {
+    "id": 2,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["輾轉難眠", "孤注一執", "一哄而散", "威嚇脅迫"],
+    "answer": 1,
+    "explanation": "正確寫法為「孤注一擲」。"
+  },
+  {
+    "id": 3,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["夙夜匪懈", "貢獻良多", "祭祀貢品", "墨守成規"],
+    "answer": 2,
+    "explanation": "正確寫法為「祭祀供品」。"
+  },
+  {
+    "id": 4,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一成不變", "老生常談", "身無長物", "哈雷慧星"],
+    "answer": 3,
+    "explanation": "正確寫法為「哈雷彗星」。"
+  },
+  {
+    "id": 5,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["坐無虛席", "毛骨悚然", "天涯海角", "東施效顰"],
+    "answer": 0,
+    "explanation": "正確寫法為「座無虛席」。"
+  },
+  {
+    "id": 6,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["屈指可數", "報怨不已", "披荊斬棘", "嶄露頭角"],
+    "answer": 1,
+    "explanation": "正確寫法為「抱怨不已」。"
+  },
+  {
+    "id": 7,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["輾轉難眠", "孤注一擲", "一轟而散", "威嚇脅迫"],
+    "answer": 2,
+    "explanation": "正確寫法為「一哄而散」。"
+  },
+  {
+    "id": 8,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["夙夜匪懈", "貢獻良多", "祭祀供品", "默守成規"],
+    "answer": 3,
+    "explanation": "正確寫法為「墨守成規」。"
+  },
+  {
+    "id": 9,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一塵不變", "老生常談", "身無長物", "哈雷彗星"],
+    "answer": 0,
+    "explanation": "正確寫法為「一成不變」。"
+  },
+  {
+    "id": 10,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["座無虛席", "毛骨聳然", "天涯海角", "東施效顰"],
+    "answer": 1,
+    "explanation": "正確寫法為「毛骨悚然」。"
+  },
+  {
+    "id": 11,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["屈指可數", "抱怨不已", "劈荊斬棘", "嶄露頭角"],
+    "answer": 2,
+    "explanation": "正確寫法為「披荊斬棘」。"
+  },
+  {
+    "id": 12,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["輾轉難眠", "孤注一擲", "一哄而散", "威嚇協迫"],
+    "answer": 3,
+    "explanation": "正確寫法為「威嚇脅迫」。"
+  },
+  {
+    "id": 13,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["宿夜匪懈", "貢獻良多", "祭祀供品", "墨守成規"],
+    "answer": 0,
+    "explanation": "正確寫法為「夙夜匪懈」。"
+  },
+  {
+    "id": 14,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一成不變", "老生長談", "身無長物", "哈雷彗星"],
+    "answer": 1,
+    "explanation": "正確寫法為「老生常談」。"
+  },
+  {
+    "id": 15,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["座無虛席", "毛骨悚然", "天崖海角", "東施效顰"],
+    "answer": 2,
+    "explanation": "正確寫法為「天涯海角」。"
+  },
+  {
+    "id": 16,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["屈指可數", "抱怨不已", "披荊斬棘", "斬露頭角"],
+    "answer": 3,
+    "explanation": "正確寫法為「嶄露頭角」。"
+  },
+  {
+    "id": 17,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["展轉難眠", "孤注一擲", "一哄而散", "威嚇脅迫"],
+    "answer": 0,
+    "explanation": "正確寫法為「輾轉難眠」。"
+  },
+  {
+    "id": 18,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["夙夜匪懈", "供獻良多", "祭祀供品", "墨守成規"],
+    "answer": 1,
+    "explanation": "正確寫法為「貢獻良多」。"
+  },
+  {
+    "id": 19,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["一成不變", "老生常談", "身無丈物", "哈雷彗星"],
+    "answer": 2,
+    "explanation": "正確寫法為「身無長物」。"
+  },
+  {
+    "id": 20,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列選項中，哪一個句子有錯字？",
+    "options": ["座無虛席", "毛骨悚然", "天涯海角", "東施笑顰"],
+    "answer": 3,
+    "explanation": "正確寫法為「東施效顰」。"
+  },
+  {
+    "id": 21,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["屈指可數", "報怨不已", "劈荊斬棘", "斬露頭角"],
+    "answer": 0,
+    "explanation": "正確寫法為「屈指可數」、「抱怨不已」、「披荊斬棘」、「嶄露頭角」。"
+  },
+  {
+    "id": 22,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["展轉難眠", "孤注一擲", "一轟而散", "威嚇協迫"],
+    "answer": 1,
+    "explanation": "正確寫法為「輾轉難眠」、「孤注一擲」、「一哄而散」、「威嚇脅迫」。"
+  },
+  {
+    "id": 23,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["宿夜匪懈", "供獻良多", "祭祀供品", "默守成規"],
+    "answer": 2,
+    "explanation": "正確寫法為「夙夜匪懈」、「貢獻良多」、「祭祀貢品」、「墨守成規」。"
+  },
+  {
+    "id": 24,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一塵不變", "老生長談", "身無丈物", "哈雷彗星"],
+    "answer": 3,
+    "explanation": "正確寫法為「一成不變」、「老生常談」、「身無長物」、「哈雷彗星」。"
+  },
+  {
+    "id": 25,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["座無虛席", "毛骨聳然", "天崖海角", "東施笑顰"],
+    "answer": 0,
+    "explanation": "正確寫法為「座無虛席」、「毛骨悚然」、「天涯海角」、「東施效顰」。"
+  },
+  {
+    "id": 26,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["曲指可數", "抱怨不已", "劈荊斬棘", "斬露頭角"],
+    "answer": 1,
+    "explanation": "正確寫法為「屈指可數」、「抱怨不已」、「披荊斬棘」、「嶄露頭角」。"
+  },
+  {
+    "id": 27,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["展轉難眠", "孤注一執", "一哄而散", "威嚇協迫"],
+    "answer": 2,
+    "explanation": "正確寫法為「輾轉難眠」、「孤注一擲」、「一哄而散」、「威嚇脅迫」。"
+  },
+  {
+    "id": 28,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["宿夜匪懈", "供獻良多", "祭祀貢品", "墨守成規"],
+    "answer": 3,
+    "explanation": "正確寫法為「夙夜匪懈」、「貢獻良多」、「祭祀貢品」、「墨守成規」。"
+  },
+  {
+    "id": 29,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一成不變", "老生長談", "身無丈物", "哈雷慧星"],
+    "answer": 0,
+    "explanation": "正確寫法為「一成不變」、「老生常談」、「身無長物」、「哈雷彗星」。"
+  },
+  {
+    "id": 30,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["坐無虛席", "毛骨悚然", "天崖海角", "東施笑顰"],
+    "answer": 1,
+    "explanation": "正確寫法為「座無虛席」、「毛骨悚然」、「天涯海角」、「東施效顰」。"
+  },
+  {
+    "id": 31,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["曲指可數", "報怨不已", "披荊斬棘", "斬露頭角"],
+    "answer": 2,
+    "explanation": "正確寫法為「屈指可數」、「抱怨不已」、「披荊斬棘」、「嶄露頭角」。"
+  },
+  {
+    "id": 32,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["展轉難眠", "孤注一執", "一轟而散", "威嚇脅迫"],
+    "answer": 3,
+    "explanation": "正確寫法為「輾轉難眠」、「孤注一擲」、「一哄而散」、「威嚇脅迫」。"
+  },
+  {
+    "id": 33,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["夙夜匪懈", "供獻良多", "祭祀貢品", "默守成規"],
+    "answer": 0,
+    "explanation": "正確寫法為「夙夜匪懈」、「貢獻良多」、「祭祀貢品」、「墨守成規」。"
+  },
+  {
+    "id": 34,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一塵不變", "老生常談", "身無丈物", "哈雷慧星"],
+    "answer": 1,
+    "explanation": "正確寫法為「一成不變」、「老生常談」、「身無長物」、「哈雷彗星」。"
+  },
+  {
+    "id": 35,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["坐無虛席", "毛骨聳然", "天涯海角", "東施笑顰"],
+    "answer": 2,
+    "explanation": "正確寫法為「座無虛席」、「毛骨悚然」、「天涯海角」、「東施效顰」。"
+  },
+  {
+    "id": 36,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["曲指可數", "報怨不已", "劈荊斬棘", "嶄露頭角"],
+    "answer": 3,
+    "explanation": "正確寫法為「屈指可數」、「抱怨不已」、「披荊斬棘」、「嶄露頭角」。"
+  },
+  {
+    "id": 37,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["輾轉難眠", "孤注一執", "一轟而散", "威嚇協迫"],
+    "answer": 0,
+    "explanation": "正確寫法為「輾轉難眠」、「孤注一擲」、「一哄而散」、「威嚇脅迫」。"
+  },
+  {
+    "id": 38,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["宿夜匪懈", "貢獻良多", "祭祀貢品", "默守成規"],
+    "answer": 1,
+    "explanation": "正確寫法為「夙夜匪懈」、「貢獻良多」、「祭祀貢品」、「墨守成規」。"
+  },
+  {
+    "id": 39,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["一塵不變", "老生長談", "身無長物", "哈雷慧星"],
+    "answer": 2,
+    "explanation": "正確寫法為「一成不變」、「老生常談」、「身無長物」、「哈雷彗星」。"
+  },
+  {
+    "id": 40,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個句子用字完全正確？",
+    "options": ["坐無虛席", "毛骨聳然", "天崖海角", "東施效顰"],
+    "answer": 3,
+    "explanation": "正確寫法為「座無虛席」、「毛骨悚然」、「天涯海角」、「東施效顰」。"
+  },
+  {
+    "id": 1,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這幅畫的構圖簡潔，主題明確，讓人看一眼就□然，完全不需要多加解釋。」缺空處宜填入？",
+    "options": ["瞭", "撩", "遼", "潦"],
+    "answer": 0,
+    "explanation": "正確寫法為「一目瞭然」。"
+  },
+  {
+    "id": 2,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「舞臺上的燈光五彩繽紛，變幻莫測，看得觀眾眼花□亂，驚嘆連連。」缺空處宜填入？",
+    "options": ["瞭", "撩", "遼", "潦"],
+    "answer": 1,
+    "explanation": "正確寫法為「眼花撩亂」。"
+  },
+  {
+    "id": 3,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他因為長期操勞過度，加上近日生病去□，身體狀況大不如前，令人擔憂。」缺空處宜填入？",
+    "options": ["市", "逝", "世", "勢"],
+    "answer": 2,
+    "explanation": "正確寫法為「生病去世」。"
+  },
+  {
+    "id": 4,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這種人才在當今社會如同鳳毛□角，非常稀少，各家公司都爭相聘請。」缺空處宜填入？",
+    "options": ["鱗", "鄰", "齡", "麟"],
+    "answer": 3,
+    "explanation": "正確寫法為「鳳毛麟角」。"
+  },
+  {
+    "id": 5,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這條街道兩旁大樓櫛比□次，展現出都市繁華的景象。」缺空處宜填入？",
+    "options": ["鱗", "麟", "鄰", "齡"],
+    "answer": 0,
+    "explanation": "正確寫法為「櫛比鱗次」。"
+  },
+  {
+    "id": 6,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他因為長期營養不良，加上繁重的勞動，顯得面黃□瘦，讓人看了很不忍心。」缺空處宜填入？",
+    "options": ["飢", "肌", "磯", "幾"],
+    "answer": 1,
+    "explanation": "正確寫法為「面黃肌瘦」。"
+  },
+  {
+    "id": 7,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這句話被視為教育界的□理名言，對於引導學生建立正確價值觀非常有幫助。」缺空處宜填入？",
+    "options": ["智", "治", "至", "誌"],
+    "answer": 2,
+    "explanation": "正確寫法為「至理名言」。"
+  },
+  {
+    "id": 8,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他在火車站匆匆一□，便消失在擁擠的人群中，沒能來得及打聲招呼。」缺空處宜填入？",
+    "options": ["撇", "憋", "蹩", "瞥"],
+    "answer": 3,
+    "explanation": "正確寫法為「匆匆一瞥」。"
+  },
+  {
+    "id": 9,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「□使如此，我們也不能輕言放棄，必須堅持到底，直到目標達成。」缺空處宜填入？",
+    "options": ["即", "既", "概", "節"],
+    "answer": 0,
+    "explanation": "正確寫法為「即使如此」。"
+  },
+  {
+    "id": 10,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「老鷹在天空中盤旋，準備隨時□取地面上的獵物。」缺空處宜填入？",
+    "options": ["覺", "攫", "钁", "厥"],
+    "answer": 1,
+    "explanation": "正確寫法為「攫取獵物」。"
+  },
+  {
+    "id": 11,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這家餐廳的料理美味無比，讓每一位饕客都忍不住大快□頤，讚不絕口。」缺空處宜填入？",
+    "options": ["朵", "垛", "躲", "剁"],
+    "answer": 0,
+    "explanation": "正確寫法為「大快朵頤」。"
+  },
+  {
+    "id": 12,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他因為投資失利，欠下鉅額債務，現在已經到了走□無路的絕境。」缺空處宜填入？",
+    "options": ["投", "頭", "股", "設"],
+    "answer": 0,
+    "explanation": "正確寫法為「走投無路」。"
+  },
+  {
+    "id": 13,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他對公司目前的薪資福利感到不滿，整天滿腹□騷，影響了辦公室的氣氛。」缺空處宜填入？",
+    "options": ["牢", "勞", "撈", "嘮"],
+    "answer": 0,
+    "explanation": "正確寫法為「滿腹牢騷」。"
+  },
+  {
+    "id": 14,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這家企業的弊病已經深入骨髓，簡直到了病入膏□的地步，很難再起死回生。」缺空處宜填入？",
+    "options": ["膏", "肓", "盲", "荒"],
+    "answer": 1,
+    "explanation": "正確寫法為「病入膏肓」。"
+  },
+  {
+    "id": 15,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「在談判桌上，必須隨時察□觀色，才能掌握對方的心理，做出正確的決策。」缺空處宜填入？",
+    "options": ["顏", "演", "言", "炎"],
+    "answer": 2,
+    "explanation": "正確寫法為「察言觀色」。"
+  },
+  {
+    "id": 16,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他在報紙上刊登了一則尋人啟□，希望能夠早日找回失散多年的親人。」缺空處宜填入？",
+    "options": ["示", "勢", "飾", "事"],
+    "answer": 3,
+    "explanation": "正確寫法為「尋人啟事」。"
+  },
+  {
+    "id": 17,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他雖然年事已高，但精神依然神采□□，談吐間充滿了智慧。」缺空處宜填入？",
+    "options": ["奕", "亦", "弈", "譯"],
+    "answer": 0,
+    "explanation": "正確寫法為「神采奕奕」。"
+  },
+  {
+    "id": 18,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「只要大家齊心協力，這項計畫一定能水□渠成，順利完成。」缺空處宜填入？",
+    "options": ["到", "道", "倒", "盜"],
+    "answer": 0,
+    "explanation": "正確寫法為「水到渠成」。"
+  },
+  {
+    "id": 19,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「對於違規行為，公司採取絕不寬□的態度，一律嚴格處罰。」缺空處宜填入？",
+    "options": ["待", "代", "貸", "袋"],
+    "answer": 2,
+    "explanation": "正確寫法為「絕不寬貸」。"
+  },
+  {
+    "id": 20,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「在未經深思熟慮的情況下就□然行事，很容易引發不可預期的後果。」缺空處宜填入？",
+    "options": ["冒", "帽", "貸", "貿"],
+    "answer": 3,
+    "explanation": "正確寫法為「貿然行事」。"
+  },
+  {
+    "id": 21,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他明明做錯了事，卻依然恬不知□，這種厚顏無恥的態度令人憤慨。」缺空處宜填入？",
+    "options": ["恥", "侈", "齒", "祉"],
+    "answer": 0,
+    "explanation": "正確寫法為「恬不知恥」。"
+  },
+  {
+    "id": 22,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「我們拭目以□，看看這項新政策究竟能為社會帶來什麼樣的改變。」缺空處宜填入？",
+    "options": ["待", "代", "貸", "呆"],
+    "answer": 0,
+    "explanation": "正確寫法為「拭目以待」。"
+  },
+  {
+    "id": 23,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他總是固步自□，不願接受新觀念，難怪事業發展一直停滯不前。」缺空處宜填入？",
+    "options": ["封", "峰", "風", "楓"],
+    "answer": 0,
+    "explanation": "正確寫法為「故步自封」。"
+  },
+  {
+    "id": 24,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「做學問必須實事求□，不能有一絲一毫的虛假與浮誇。」缺空處宜填入？",
+    "options": ["是", "事", "市", "勢"],
+    "answer": 0,
+    "explanation": "正確寫法為「實事求是」。"
+  },
+  {
+    "id": 25,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這場演講大約需要一□香的時間，請各位聽眾耐心等候。」缺空處宜填入？",
+    "options": ["炷", "柱", "注", "駐"],
+    "answer": 0,
+    "explanation": "正確寫法為「一炷香」。"
+  },
+  {
+    "id": 26,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他因為過度驚嚇，導致當時不省人□，被緊急送往醫院急救。」缺空處宜填入？",
+    "options": ["事", "是", "勢", "示"],
+    "answer": 0,
+    "explanation": "正確寫法為「不省人事」。"
+  },
+  {
+    "id": 27,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他在這次的考試中表現優異，再度名列前□，實至名歸。」缺空處宜填入？",
+    "options": ["茅", "矛", "予", "毛"],
+    "answer": 0,
+    "explanation": "正確寫法為「名列前茅」。"
+  },
+  {
+    "id": 28,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這兩人的觀點完全不同，簡直是處於□盾之間，很難達成共識。」缺空處宜填入？",
+    "options": ["茅", "矛", "予", "毛"],
+    "answer": 0,
+    "explanation": "正確寫法為「矛盾之間」。"
+  },
+  {
+    "id": 29,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「為了邀請這位專家，他展現誠意，三顧□廬，終於打動了對方。」缺空處宜填入？",
+    "options": ["茅", "矛", "毛", "卯"],
+    "answer": 0,
+    "explanation": "正確寫法為「三顧茅廬」。"
+  },
+  {
+    "id": 30,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他毛□自薦，主動爭取這次出國考察的機會，勇氣可嘉。」缺空處宜填入？",
+    "options": ["矛", "遂", "隨", "隧"],
+    "answer": 1,
+    "explanation": "正確寫法為「毛遂自薦」。"
+  },
+  {
+    "id": 31,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這項法案已經通過內□成員的審議，即將送交國會表決。」缺空處宜填入？",
+    "options": ["閣", "革", "隔", "格"],
+    "answer": 0,
+    "explanation": "正確寫法為「內閣成員」。"
+  },
+  {
+    "id": 32,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他自知罪孽深重，在法官面前俯□認罪，請求減輕刑責。」缺空處宜填入？",
+    "options": ["首", "手", "守", "受"],
+    "answer": 0,
+    "explanation": "正確寫法為「俯首認罪」。"
+  },
+  {
+    "id": 33,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「元□燈會當晚，街道上擠滿了賞燈的民眾，好不熱鬧。」缺空處宜填入？",
+    "options": ["宵", "霄", "消", "銷"],
+    "answer": 0,
+    "explanation": "正確寫法為「元宵燈會」。"
+  },
+  {
+    "id": 34,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他的想像力豐富，思緒總能飛到九□雲外，令人難以捉摸。」缺空處宜填入？",
+    "options": ["宵", "霄", "消", "銷"],
+    "answer": 1,
+    "explanation": "正確寫法為「九霄雲外」。"
+  },
+  {
+    "id": 35,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這件事的真相不明就□，我們不應隨意猜測，以免造成誤會。」缺空處宜填入？",
+    "options": ["理", "裡", "里", "禮"],
+    "answer": 1,
+    "explanation": "正確寫法為「不明就裡」。"
+  },
+  {
+    "id": 36,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這場比賽他出其不□，運用奇招擊敗了強敵，令人大開眼界。」缺空處宜填入？",
+    "options": ["意", "異", "義", "奕"],
+    "answer": 0,
+    "explanation": "正確寫法為「出其不意」。"
+  },
+  {
+    "id": 37,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他運用靈活的戰術出奇制□，成功扭轉了戰局，贏得最後的勝利。」缺空處宜填入？",
+    "options": ["勝", "盛", "剩", "聖"],
+    "answer": 0,
+    "explanation": "正確寫法為「出奇制勝」。"
+  },
+  {
+    "id": 38,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他從小刻苦耐□，靠著半工半讀完成了大學學業。」缺空處宜填入？",
+    "options": ["勞", "嘮", "牢", "撈"],
+    "answer": 0,
+    "explanation": "正確寫法為「刻苦耐勞」。"
+  },
+  {
+    "id": 39,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「我們應該珍惜並傳承這項□有文化，這是祖先留下的寶貴資產。」缺空處宜填入？",
+    "options": ["固", "故", "錮", "顧"],
+    "answer": 0,
+    "explanation": "正確寫法為「固有文化」。"
+  },
+  {
+    "id": 40,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「朋友之間應該禮□往來，才能維持長久且良好的互動關係。」缺空處宜填入？",
+    "options": ["尚", "上", "向", "倘"],
+    "answer": 0,
+    "explanation": "正確寫法為「禮尚往來」。"
+  },
+  {
+    "id": 41,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這項數據只要□指可數，就能算出結果，不需要動用計算機。」缺空處宜填入？",
+    "options": ["屈", "曲", "區", "取"],
+    "answer": 0,
+    "explanation": "正確寫法為「屈指可數」。"
+  },
+  {
+    "id": 42,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「面對無理的指控，他感到憤怒，抱怨不□，決定採取法律行動。」缺空處宜填入？",
+    "options": ["已", "己", "以", "異"],
+    "answer": 0,
+    "explanation": "正確寫法為「抱怨不已」。"
+  },
+  {
+    "id": 43,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「在創業的過程中，我們必須披荊□棘，克服各種困難，才能邁向成功。」缺空處宜填入？",
+    "options": ["斬", "展", "嶄", "盞"],
+    "answer": 0,
+    "explanation": "正確寫法為「披荊斬棘」。"
+  },
+  {
+    "id": 44,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他才華洋溢，年紀輕輕就□露頭角，深受業界的重視。」缺空處宜填入？",
+    "options": ["嶄", "斬", "展", "占"],
+    "answer": 0,
+    "explanation": "正確寫法為「嶄露頭角」。"
+  },
+  {
+    "id": 45,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他因為心事重重，整晚輾轉難□，直到天亮才勉強入睡。」缺空處宜填入？",
+    "options": ["眠", "綿", "緬", "棉"],
+    "answer": 0,
+    "explanation": "正確寫法為「輾轉難眠」。"
+  },
+  {
+    "id": 46,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「在最後關頭，他決定孤注一□，將所有籌碼都押在這次的計畫上。」缺空處宜填入？",
+    "options": ["擲", "執", "值", "質"],
+    "answer": 0,
+    "explanation": "正確寫法為「孤注一擲」。"
+  },
+  {
+    "id": 47,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「聽到這個消息，人群一□而散，紛紛跑去查看究竟發生了什麼事。」缺空處宜填入？",
+    "options": ["哄", "烘", "洪", "轟"],
+    "answer": 0,
+    "explanation": "正確寫法為「一哄而散」。"
+  },
+  {
+    "id": 48,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「歹徒以暴力威嚇□迫受害者，這種行為絕對無法被法律所容忍。」缺空處宜填入？",
+    "options": ["脅", "協", "挾", "邪"],
+    "answer": 0,
+    "explanation": "正確寫法為「威嚇脅迫」。"
+  },
+  {
+    "id": 49,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他夙夜匪□，為了達成目標，每天都辛勤工作，從不喊累。」缺空處宜填入？",
+    "options": ["懈", "謝", "械", "蟹"],
+    "answer": 0,
+    "explanation": "正確寫法為「夙夜匪懈」。"
+  },
+  {
+    "id": 50,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他對社會的□獻良多，因此榮獲了傑出貢獻獎。」缺空處宜填入？",
+    "options": ["貢", "頁", "共", "供"],
+    "answer": 0,
+    "explanation": "正確寫法為「貢獻良多」。"
+  },
+  {
+    "id": 51,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「祭祀□品是民間習俗的一部分，代表了對神明的敬意。」缺空處宜填入？",
+    "options": ["供", "共", "貢", "頁"],
+    "answer": 0,
+    "explanation": "正確寫法為「祭祀供品」。"
+  },
+  {
+    "id": 52,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「我們不能墨守□規，必須勇於創新，才能跟上時代的腳步。」缺空處宜填入？",
+    "options": ["成", "城", "誠", "程"],
+    "answer": 0,
+    "explanation": "正確寫法為「墨守成規」。"
+  },
+  {
+    "id": 53,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這項規定一旦制定，就不能一成不□，必須根據實際情況進行調整。」缺空處宜填入？",
+    "options": ["變", "辨", "辯", "辮"],
+    "answer": 0,
+    "explanation": "正確寫法為「一成不變」。"
+  },
+  {
+    "id": 54,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這些道理已經是老生□談，大家早就聽膩了，需要一些新的見解。」缺空處宜填入？",
+    "options": ["常", "長", "場", "唱"],
+    "answer": 0,
+    "explanation": "正確寫法為「老生常談」。"
+  },
+  {
+    "id": 55,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「他生活簡樸，身無□物，卻過得非常充實快樂。」缺空處宜填入？",
+    "options": ["長", "常", "漲", "章"],
+    "answer": 0,
+    "explanation": "正確寫法為「身無長物」。"
+  },
+  {
+    "id": 56,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「哈雷□星每隔七十六年左右就會接近地球一次，是天文界的大事。」缺空處宜填入？",
+    "options": ["彗", "慧", "惠", "繪"],
+    "answer": 0,
+    "explanation": "正確寫法為「哈雷彗星」。"
+  },
+  {
+    "id": 57,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「這場音樂會座無虛□，連走道都站滿了聽眾，可見其受歡迎程度。」缺空處宜填入？",
+    "options": ["席", "習", "襲", "惜"],
+    "answer": 0,
+    "explanation": "正確寫法為「座無虛席」。"
+  },
+  {
+    "id": 58,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「看到電影中恐怖的片段，我不禁毛骨□然，全身起雞皮疙瘩。」缺空處宜填入？",
+    "options": ["悚", "束", "聳", "慫"],
+    "answer": 0,
+    "explanation": "正確寫法為「毛骨悚然」。"
+  },
+  {
+    "id": 59,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「無論相隔天□海角，我們的心永遠連在一起，不會改變。」缺空處宜填入？",
+    "options": ["涯", "崖", "牙", "芽"],
+    "answer": 0,
+    "explanation": "正確寫法為「天涯海角」。"
+  },
+  {
+    "id": 60,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「東施效□的故事告訴我們，盲目模仿他人，往往會收到反效果。」缺空處宜填入？",
+    "options": ["顰", "頻", "貧", "平"],
+    "answer": 0,
+    "explanation": "正確寫法為「東施效顰」。"
+  }
+]
+
